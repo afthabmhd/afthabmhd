@@ -72,9 +72,8 @@
 
 ## 🌎 Connect with Me
 📧 Email: [afthabmuhammadthayyil@gmail.com](mailto:afthabmuhammadthayyil@gmail.com)  
-🔗 GitHub: [github.com/your-username](https://github.com/your-username)  
-💼 LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) *(Optional)*  
-
+🔗 GitHub: [github.com/afthabmhd](https://github.com/afthabmhd)  
+💼 LinkedIn: [linkedin.com/in/afthabmhd](https://linkedin.com/in/afthabmhd)
 ---
 
 🔥 **Let's build, innovate, and explore the future of technology!** 🚀
