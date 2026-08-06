@@ -162,9 +162,4 @@ Based in  Kasargod, Kerala (remote-ready)
 
 <br/>
 
-<h3 align="center">GitHub</h3>
-
-<div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=afthabmhd&show_icons=true&hide_border=true&theme=default&title_color=333333&icon_color=333333&text_color=555555&bg_color=00000000"/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afthabmhd&layout=compact&hide_border=true&title_color=333333&text_color=555555&bg_color=00000000"/>
 </div>
