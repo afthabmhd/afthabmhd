@@ -57,7 +57,7 @@ Data / Tools  ◆ SQLite   ◆ Git      ◆ Arduino
 </td>
 <td align="center">
 <a href="https://github.com/afthabmhd/retail-management-system">
-<img src="./assets/Dashboard Logo.png" width="88"/>
+<img src="./assets/Sales Logo.png" width="88"/>
 <br/><sub><b>RETAIL MGMT</b></sub>
 </a>
 </td>
