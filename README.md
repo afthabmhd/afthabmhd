@@ -1,8 +1,6 @@
 ```
-╭──────────────────────────────────────────────────────────────╮
-│  AFTAB MOHAMED THAYYIL                                        │
-│  Digital Systems Developer · Technical Consultant             │
-╰──────────────────────────────────────────────────────────────╯
+AFTAB MOHAMED THAYYIL
+Digital Systems Developer · Technical Consultant
 ```
 
 ```console
@@ -40,19 +38,14 @@ Data / Tools  ◆ SQLite   ◆ Git      ◆ Arduino
 
 <table>
 <tr>
-<td width="90" align="center" valign="top">
-  <img src="./assets/Mercury Logo.png" width="72"/>
+<td width="90" align="center" valign="middle">
+  <img src="./assets/Mercury Logo.png" width="64"/>
 </td>
 <td>
 
-```
-╭────────────────────────────────────────────╮
-│                  MERCURY                    │
-│    Decentralized Mesh Messaging Platform    │
-╰────────────────────────────────────────────╯
-```
-
 ```console
+MERCURY — Decentralized Mesh Messaging Platform
+
 $ mercury status
 
 ● End-to-end encryption    Curve25519 (PyNaCl)
@@ -68,21 +61,15 @@ repo     github.com/afthabmhd/mercury
 
 </td>
 </tr>
-<tr><td colspan="2"><br/></td></tr>
 <tr>
-<td width="90" align="center" valign="top">
-  <img src="./assets/Sentry Logo.png" width="72"/>
+<td width="90" align="center" valign="middle">
+  <img src="./assets/Sentry Logo.png" width="64"/>
 </td>
 <td>
 
-```
-╭────────────────────────────────────────────╮
-│                  SENTRY                     │
-│  Cognitive Behavioural Biometric Auth       │
-╰────────────────────────────────────────────╯
-```
-
 ```console
+SENTRY — Cognitive Behavioural Biometric Auth
+
 $ sentry status
 
 Loading models...
@@ -102,21 +89,15 @@ repo     github.com/afthabmhd/sentry
 
 </td>
 </tr>
-<tr><td colspan="2"><br/></td></tr>
 <tr>
-<td width="90" align="center" valign="top">
-  <img src="./assets/Araknid Logo.png" width="72"/>
+<td width="90" align="center" valign="middle">
+  <img src="./assets/Araknid Logo.png" width="64"/>
 </td>
 <td>
 
-```
-╭────────────────────────────────────────────╮
-│                 ARAKNID                     │
-│   Visual Block-Based C Programming          │
-╰────────────────────────────────────────────╯
-```
-
 ```console
+ARAKNID — Visual Block-Based C Programming
+
 $ araknid status
 
 ● Visual block canvas      drag-and-drop program building
@@ -131,21 +112,15 @@ repo     github.com/afthabmhd/araknid
 
 </td>
 </tr>
-<tr><td colspan="2"><br/></td></tr>
 <tr>
-<td width="90" align="center" valign="top">
-  <img src="./assets/Dashboard Logo.png" width="72"/>
+<td width="90" align="center" valign="middle">
+  <img src="./assets/Dashboard Logo.png" width="64"/>
 </td>
 <td>
 
-```
-╭────────────────────────────────────────────╮
-│         RETAIL MANAGEMENT SYSTEM            │
-│    Client Sales & Operations Platform       │
-╰────────────────────────────────────────────╯
-```
-
 ```console
+RETAIL MANAGEMENT SYSTEM — Client Sales & Operations Platform
+
 $ retail status
 
 ● Authentication           JWT, bcrypt, role-based access
