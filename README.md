@@ -1,79 +1,182 @@
-<h1 align="center" style="font-family: 'Arial', sans-serif; color: #FF9900;">🚀 Hey, I'm Aftab Mohamed! 👨‍💻</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00A86B&center=true&width=500&lines=CS+Student+%7C+Robotics+%7C+Arduino+Developer;Building+Visual+Programming+Tools;Exploring+Embedded+Systems+%26+Automation">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,100:00A86B&height=200&section=header&text=Aftab%20Mohamed%20Thayyil&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Systems%20Developer%20%26%20Technical%20Consultant&descAlignY=58&descSize=18" width="100%"/>
 
----
+<a href="https://linkedin.com/in/afthabmhd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:afthabmuhammadthayyil@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://afthabmhd.me"><img src="https://img.shields.io/badge/Portfolio-1F3864?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-## 🧑‍💻 About Me
-- 🎓 **B.Tech Computer Science | SNGCET (2026)**
-- 🤖 **Robotics & Embedded Systems Enthusiast**
-- 🛠️ **Developing 'Araknid' - A Visual Programming Tool for C**
-- 🚀 **Exploring Web Dev, IoT & Low-Level Programming**
+</div>
 
----
+<br/>
 
-## 🔥 Technologies & Skills
+## About
 
-### 💻 Programming & Development
-![C](https://img.shields.io/badge/-C-000000?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML-000000?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-000000?style=for-the-badge&logo=css3&logoColor=white)
+Computer Science Engineer (B.Tech, 2026) with 3+ years of freelance software
+development, working across applied cryptography, ML-driven security, and
+full-stack systems.
 
-### ⚙️ Hardware & Robotics
-![Arduino](https://img.shields.io/badge/-Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white)
-![Embedded Systems](https://img.shields.io/badge/-Embedded%20Systems-000000?style=for-the-badge)
-![IoT](https://img.shields.io/badge/-IoT-000000?style=for-the-badge)
+<div align="center">
 
-### 🛠️ Tools & Frameworks
-![React (Learning)](https://img.shields.io/badge/-React-000000?style=for-the-badge&logo=react&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/-VS%20Code-000000?style=for-the-badge&logo=visual-studio-code)
+<img src="https://img.shields.io/badge/Applied_Cryptography-1F3864?style=flat-square&logo=letsencrypt&logoColor=white"/>
+<img src="https://img.shields.io/badge/Distributed_Systems-1F3864?style=flat-square&logo=googlecloudspanner&logoColor=white"/>
+<img src="https://img.shields.io/badge/ML_Security-1F3864?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Developer_Tooling-1F3864?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Full--Stack_Platforms-1F3864?style=flat-square&logo=react&logoColor=white"/>
 
----
+</div>
 
-## 🚀 Featured Projects
-<table align="center" style="border-spacing: 30px;">
-  <tr>
-    <td align="center" style="border: 0x solid #000000; border-radius: 20px; padding: 20px; margin: 20px; text-align: center; width: 220px;">
-      <a href="https://github.com/yourusername/Araknid" target="_blank">
-        <img src="https://drive.google.com/uc?export=view&id=1eYEVWdGxa8R8PtMRvUu2zIULJp41vanO" alt="Araknid Logo" style="width: 120px; height: 120px; object-fit: cover; border-radius: 20px;">
-        <p><b>Araknid</b></p>
-      </a>
-    </td>
-    <td align="center" style="border: 0px solid #FF9900; border-radius: 20px; padding: 50px; margin: 10px; text-align: center; width: 220px;">
-      <a href="#" target="_blank">
-        <img src="https://i.pinimg.com/originals/d8/31/ab/d831ab6f16f82c542868bbd8b708c828.jpg" alt="Arduino Automation Logo" style="width: 120px; height: 120px; object-fit: cover; border-radius: 20px;">
-        <p><b>Arduino Smart Automation</b></p>
-      </a>
-    </td>
-    </tr>
+<br/>
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+
+**Backend & Frameworks**
+<br/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
+
+**Frontend**
+<br/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white"/>
+
+**Security & Auth**
+<br/>
+<img src="https://img.shields.io/badge/PyNaCl_(Curve25519)-1F3864?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
+<img src="https://img.shields.io/badge/Argon2-1F3864?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/bcrypt-1F3864?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
+
+**Machine Learning & Data**
+<br/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
+
+**Databases & Tools**
+<br/>
+<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+
+</div>
+
+<br/>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="120" align="center">
+  <img src="./assets/mercury-logo.png" width="90"/>
+</td>
+<td>
+
+### [MERCURY](https://github.com/afthabmhd/mercury) — Decentralized Mesh Messaging Platform
+Experimental, fully-simulated peer-to-peer messenger exploring end-to-end
+encryption, decentralized identity, and mesh resilience. Messages are
+encrypted with **Curve25519 (PyNaCl)**, identities are **DID**-based and
+exchanged via QR code, and a configurable **chaos-engineering layer**
+(packet drop / injected latency) lets delivery reliability be tested under
+degraded network conditions — all visualized live on a network topology
+dashboard.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/PyNaCl-1F3864?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+  <img src="./assets/sentry-logo.png" width="90"/>
+</td>
+<td>
+
+### [SENTRY](https://github.com/afthabmhd/sentry) — Cognitive Behavioural Biometric Authentication
+Continuous, passive identity verification that runs silently in the
+background — no password re-entry required. Every 10 seconds, a
+**12-dimensional behavioural fingerprint** (keystroke rhythm, mouse
+dynamics, scroll behaviour, adaptive-response metrics) is scored against a
+per-user **decoupled Isolation Forest ensemble** (scikit-learn). If
+behaviour stops matching the enrolled user, the workstation locks
+automatically.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+  <img src="./assets/araknid-logo.png" width="90"/>
+</td>
+<td>
+
+### [Araknid](https://github.com/afthabmhd/araknid) — Visual Block-Based C Programming
+A desktop IDE that turns C programming into drag-and-drop visual blocks —
+built for making programming concepts tangible and easy to learn. Blocks
+generate real, readable C code in real time, with a built-in **GCC**
+backend for one-click compile, run, and in-app error reporting.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/GCC-A8B9CC?style=flat-square&logo=gnu&logoColor=black"/>
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+  <img src="./assets/dashboard-logo.png" width="90"/>
+</td>
+<td>
+
+### [Retail Management System](https://github.com/afthabmhd/retail-management-system) — Client Sales & Operations Platform
+Full-stack retail management platform built for a menswear retail client —
+covering point-of-sale, inventory (store/warehouse), sales analytics,
+finances, loyalty customers, and role-based staff accounts, with a complete
+audit log of every action taken.
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+
+</td>
+</tr>
 </table>
 
----
+<br/>
 
-## 📈 Learning & Goals
-- 🚀 Advancing **React.js** for UI/UX development
-- 🤖 Expanding **AI-powered robotics** & automation
-- 🛠 Refining **low-level C programming & hardware control**
+## GitHub Stats
 
----
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=afthabmhd&show_icons=true&theme=default&hide_border=true&title_color=1F3864&icon_color=00A86B&text_color=333333"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afthabmhd&layout=compact&hide_border=true&title_color=1F3864&text_color=333333"/>
+</div>
 
-## 🎯 Quote of the Day
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react">
-</p>
+<div align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=afthabmhd&hide_border=true&background=FFFFFF00&stroke=1F3864&ring=00A86B&fire=00A86B&currStreakLabel=1F3864"/>
+</div>
 
----
+<br/>
 
-## 🌎 Connect with Me
-📧 Email: [afthabmuhammadthayyil@gmail.com](mailto:afthabmuhammadthayyil@gmail.com)  
-🔗 GitHub: [github.com/afthabmhd](https://github.com/afthabmhd)  
-💼 LinkedIn: [linkedin.com/in/afthabmhd](https://linkedin.com/in/afthabmhd)
----
-
-🔥 **Let's build, innovate, and explore the future of technology!** 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A86B,100:1F3864&height=100&section=footer" width="100%"/>
