@@ -1,7 +1,13 @@
-```
-AFTAB MOHAMED THAYYIL
-Digital Systems Developer · Technical Consultant
-```
+<h1 align="center">AFTAB MOHAMED THAYYIL</h1>
+<p align="center">Digital Systems Developer · Technical Consultant</p>
+
+<p align="center">
+<a href="mailto:afthabmuhammadthayyil@gmail.com">afthabmuhammadthayyil@gmail.com</a> ·
+<a href="https://linkedin.com/in/afthabmhd">linkedin.com/in/afthabmhd</a> ·
+<a href="https://afthabmhd.me">afthabmhd.me</a>
+</p>
+
+<br/>
 
 ```console
 $ whoami
@@ -11,17 +17,9 @@ Computer Science Engineer (B.Tech, 2026)
 Focus: applied cryptography · ML-driven security · full-stack systems
 ```
 
-```console
-$ contact --list
+<br/>
 
-email      afthabmuhammadthayyil@gmail.com
-linkedin   linkedin.com/in/afthabmhd
-site       afthabmhd.me
-```
-
----
-
-### Stack
+<h3 align="center">Stack</h3>
 
 ```
 Languages     ◆ Python   ◆ JavaScript   ◆ C   ◆ C++
@@ -32,20 +30,46 @@ ML / Data     ◆ scikit-learn  ◆ NumPy  ◆ SciPy
 Data / Tools  ◆ SQLite   ◆ Git      ◆ Arduino
 ```
 
----
+<br/>
 
-## Projects
+<h3 align="center">Projects</h3>
 
-<table>
+<div align="center">
+<table border="0" cellspacing="0" cellpadding="20">
 <tr>
-<td width="90" align="center" valign="middle">
-  <img src="./assets/Mercury Logo.png" width="64"/>
+<td align="center">
+<a href="https://github.com/afthabmhd/mercury">
+<img src="./assets/Mercury Logo.png" width="88"/>
+<br/><sub><b>MERCURY</b></sub>
+</a>
 </td>
-<td>
+<td align="center">
+<a href="https://github.com/afthabmhd/sentry">
+<img src="./assets/Sentry Logo.png" width="88"/>
+<br/><sub><b>SENTRY</b></sub>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/afthabmhd/araknid">
+<img src="./assets/Araknid Logo.png" width="88"/>
+<br/><sub><b>ARAKNID</b></sub>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/afthabmhd/retail-management-system">
+<img src="./assets/Dashboard Logo.png" width="88"/>
+<br/><sub><b>RETAIL MGMT</b></sub>
+</a>
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+#### MERCURY — Decentralized Mesh Messaging Platform
 
 ```console
-MERCURY — Decentralized Mesh Messaging Platform
-
 $ mercury status
 
 ● End-to-end encryption    Curve25519 (PyNaCl)
@@ -59,17 +83,9 @@ stack    Python · FastAPI · WebSockets · aiohttp · React
 repo     github.com/afthabmhd/mercury
 ```
 
-</td>
-</tr>
-<tr>
-<td width="90" align="center" valign="middle">
-  <img src="./assets/Sentry Logo.png" width="64"/>
-</td>
-<td>
+#### SENTRY — Cognitive Behavioural Biometric Authentication
 
 ```console
-SENTRY — Cognitive Behavioural Biometric Auth
-
 $ sentry status
 
 Loading models...
@@ -87,17 +103,9 @@ stack    Python · scikit-learn · Electron · React · NumPy
 repo     github.com/afthabmhd/sentry
 ```
 
-</td>
-</tr>
-<tr>
-<td width="90" align="center" valign="middle">
-  <img src="./assets/Araknid Logo.png" width="64"/>
-</td>
-<td>
+#### ARAKNID — Visual Block-Based C Programming
 
 ```console
-ARAKNID — Visual Block-Based C Programming
-
 $ araknid status
 
 ● Visual block canvas      drag-and-drop program building
@@ -110,17 +118,9 @@ stack    Python · PyQt5 · GCC
 repo     github.com/afthabmhd/araknid
 ```
 
-</td>
-</tr>
-<tr>
-<td width="90" align="center" valign="middle">
-  <img src="./assets/Dashboard Logo.png" width="64"/>
-</td>
-<td>
+#### RETAIL MANAGEMENT SYSTEM — Client Sales & Operations Platform
 
 ```console
-RETAIL MANAGEMENT SYSTEM — Client Sales & Operations Platform
-
 $ retail status
 
 ● Authentication           JWT, bcrypt, role-based access
@@ -135,13 +135,9 @@ stack    Node.js · Express · React · SQLite · JWT
 repo     github.com/afthabmhd/retail-management-system
 ```
 
-</td>
-</tr>
-</table>
+<br/>
 
----
-
-### Repositories
+<h3 align="center">Repositories</h3>
 
 ```
 afthabmhd
@@ -151,9 +147,9 @@ afthabmhd
 └── retail-management-system    full-stack retail management platform
 ```
 
----
+<br/>
 
-### Status
+<h3 align="center">Status</h3>
 
 ```
 ──────────────────────────────
@@ -164,9 +160,9 @@ Based in  Kasargod, Kerala (remote-ready)
 ──────────────────────────────
 ```
 
----
+<br/>
 
-### GitHub
+<h3 align="center">GitHub</h3>
 
 <div align="center">
 <img height="150" src="https://github-readme-stats.vercel.app/api?username=afthabmhd&show_icons=true&hide_border=true&theme=default&title_color=333333&icon_color=333333&text_color=555555&bg_color=00000000"/>
