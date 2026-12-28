@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Aftab Mohamed Thayyil. Digital Systems Developer · Technical Consultant">
+<a href="https://afthab.online"><img src="assets/hero.svg" width="100%" alt="Aftab Mohamed Thayyil. Digital Systems Developer · Technical Consultant"></a>
 
-<p><a href="https://linkedin.com/in/afthabmhd">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:afthabmuhammadthayyil@gmail.com">Email</a></p>
+<p><a href="https://afthab.online"><b>afthab.online</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/afthabmhd">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:afthabmuhammadthayyil@gmail.com">Email</a></p>
 
 </div>
 
