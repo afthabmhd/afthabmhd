@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://afthab.online"><img src="assets/hero.svg" width="100%" alt="Aftab Mohamed Thayyil. Digital Systems Developer · Technical Consultant"></a>
+<a href="https://afthab.online"><img src="assets/hero.svg" width="100%" alt="Aftab Mohamed Thayyil. Developer."></a>
 
 <p><a href="https://afthab.online"><b>afthab.online</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/afthabmhd">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:afthabmuhammadthayyil@gmail.com">Email</a></p>
 
@@ -8,7 +8,7 @@
 
 <br>
 
-I'm a computer science engineer (B.Tech, 2026) with over three years of freelance software work behind me. I like systems you can watch working: messages finding a new route, a model noticing something is off, a codebase laid out as a map.
+I'm a developer with a computer science degree (B.Tech, 2026) and over three years of freelance work behind me. I also design, write, teach and take photographs, and all of it finds its way into the things I make.
 
 Based in Kasargod, Kerala, and happy to work remotely.
 
