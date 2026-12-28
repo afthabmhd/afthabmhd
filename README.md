@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://afthab.online"><img src="assets/header-comic.svg" width="100%" alt="Aftab Mohamed Thayyil. Developer."></a>
+<a href="https://afthab.online"><img src="assets/header-aftab.svg" width="100%" alt="Aftab Mohamed Thayyil"></a>
 
 <p><a href="https://afthab.online"><b>afthab.online</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/afthabmhd">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:afthabmuhammadthayyil@gmail.com">Email</a></p>
 
